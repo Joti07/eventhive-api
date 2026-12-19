@@ -2,7 +2,7 @@
 
 Event & ticket booking backend: organizers publish events, attendees book tickets against a seat-count inventory.
 
-- **Live URL:** `https://<your-app>.onrender.com`
+- **Live URL:** [`https://eventhive-api-ib9n.onrender.com`](https://eventhive-api-ib9n.onrender.com)
 - **Interview video:** `<your Google Drive / YouTube (unlisted) link>`
 
 ## Tech stack
